@@ -3,6 +3,7 @@
     "services": "Servicios",
     "process": "Proceso",
     "stack": "Stack",
+    "product": "Facturación",
     "cases": "Casos",
     "clients": "Clientes",
     "cta": "Hablemos →"
@@ -75,6 +76,40 @@
         "Revenue sharing en proyectos"
       ]
     }
+  },
+  "product": {
+    "eyebrow": "Producto propio",
+    "title1": "Facturación electrónica SRI,",
+    "title2": "100 % gratis.",
+    "subtitle": "Nuestra plataforma para negocios de Ecuador: emite facturas y demás comprobantes autorizados por el SRI desde un panel web, una API REST o escribiéndole a un bot de WhatsApp con inteligencia artificial. Sin mensualidad, sin tarjeta y sin límite de facturas.",
+    "cards": [
+      {
+        "title": "Gratis de verdad",
+        "desc": "Sin mensualidad ni tarjeta. Límites de uso razonable publicados y cualquier costo futuro se avisa con 30 días.",
+        "link": "Precios y límites",
+        "path": "/docs/precios"
+      },
+      {
+        "title": "Tu firma, cifrada",
+        "desc": "El archivo .p12 y su contraseña se guardan cifrados con AES-256, nunca se muestran y solo se usan para firmar.",
+        "link": "Seguridad",
+        "path": "/docs/seguridad"
+      },
+      {
+        "title": "WhatsApp oficial",
+        "desc": "API oficial de WhatsApp Business de Meta. Factura escribiendo, con una nota de voz o una foto, y revisa antes de emitir.",
+        "link": "Cómo funciona",
+        "path": "/facturacion-electronica-por-whatsapp"
+      },
+      {
+        "title": "API pública",
+        "desc": "API REST documentada, webhooks firmados y especificación OpenAPI 3.1 para integrar tu sistema, tienda o ERP.",
+        "link": "Documentación",
+        "path": "/docs/api"
+      }
+    ],
+    "cta_primary": "Registrar mi empresa gratis →",
+    "cta_secondary": "Ver la API"
   },
   "process": {
     "eyebrow": "Cómo trabajamos",

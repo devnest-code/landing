@@ -3,6 +3,7 @@
     "services": "Services",
     "process": "Process",
     "stack": "Stack",
+    "product": "E-invoicing",
     "cases": "Cases",
     "clients": "Clients",
     "cta": "Let's Talk →"
@@ -75,6 +76,40 @@
         "Project revenue sharing"
       ]
     }
+  },
+  "product": {
+    "eyebrow": "Our own product",
+    "title1": "SRI e-invoicing for Ecuador,",
+    "title2": "100% free.",
+    "subtitle": "Our platform for businesses in Ecuador: issue invoices and other documents authorized by the SRI from a web panel, a REST API or by texting an AI-powered WhatsApp bot. No monthly fee, no credit card and no invoice limit.",
+    "cards": [
+      {
+        "title": "Truly free",
+        "desc": "No monthly fee or card. Published fair-use limits, and any future cost is announced 30 days in advance.",
+        "link": "Pricing and limits",
+        "path": "/docs/precios"
+      },
+      {
+        "title": "Your signature, encrypted",
+        "desc": "The .p12 file and its password are stored encrypted with AES-256, never shown and only used to sign.",
+        "link": "Security",
+        "path": "/docs/seguridad"
+      },
+      {
+        "title": "Official WhatsApp",
+        "desc": "Official Meta WhatsApp Business API. Invoice by text, voice note or photo, and review before issuing.",
+        "link": "How it works",
+        "path": "/facturacion-electronica-por-whatsapp"
+      },
+      {
+        "title": "Public API",
+        "desc": "Documented REST API, signed webhooks and an OpenAPI 3.1 spec to connect your system, store or ERP.",
+        "link": "Documentation",
+        "path": "/docs/api"
+      }
+    ],
+    "cta_primary": "Sign up my business for free →",
+    "cta_secondary": "See the API"
   },
   "process": {
     "eyebrow": "How we work",

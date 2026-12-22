@@ -1,6 +1,6 @@
 'use client'
 import { useEffect, useState } from 'react'
-import { useTranslations } from 'next-intl'
+import { useTranslations, useLocale } from 'next-intl'
 import { Logo } from '@/components/ui/Logo'
 import { LangSwitcher } from '@/components/ui/LangSwitcher'
 
@@ -8,11 +8,13 @@ const links = [
   { href: '#services', key: 'services' },
   { href: '#process', key: 'process' },
   { href: '#stack', key: 'stack' },
+  { href: '#producto', key: 'product' },
   { href: '#cases', key: 'cases' },
   { href: '#testi', key: 'clients' },
 ] as const
 
 export default function Navbar() {
+  const locale = useLocale()
   const t = useTranslations('nav')
   const [scrolled, setScrolled] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
@@ -25,7 +27,10 @@ export default function Navbar() {
 
   const scrollTo = (id: string) => {
     setMenuOpen(false)
-    document.querySelector(id)?.scrollIntoView({ behavior: 'smooth' })
+    const target = document.querySelector(id)
+    // A section that only the home page has (e.g. #producto on /usa): go to it on the home page of this language.
+    if (target) target.scrollIntoView({ behavior: 'smooth' })
+    else window.location.assign('/' + locale + id)
   }
 
   return (
