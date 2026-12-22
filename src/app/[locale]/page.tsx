@@ -17,6 +17,20 @@ const jsonLd = {
   url: 'https://devnestcode.vercel.app',
   description:
     'Custom software development company specializing in outsourcing, bespoke software, and proprietary digital products.',
+  legalName: 'DEVNEST S.A.',
+  taxID: '1391937949001',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Medardo Cevallos y 15 de Abril',
+    addressLocality: 'Portoviejo',
+    addressRegion: 'Manabí',
+    addressCountry: 'EC',
+  },
+  sameAs: [
+    'https://www.instagram.com/devnestcode',
+    'https://www.tiktok.com/@devnestcode',
+    'https://www.facebook.com/devnestcode',
+  ],
   foundingLocation: { '@type': 'Place', name: 'Ecuador' },
   areaServed: 'Worldwide',
   contactPoint: {
